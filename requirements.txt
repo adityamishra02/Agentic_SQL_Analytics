@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-openai
+langchain-community
+sqlalchemy
+python-dotenv
+langchain-groq
+psycopg2-binary
+pandas 
+sqlalchemy
